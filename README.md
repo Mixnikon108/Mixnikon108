@@ -1,10 +1,10 @@
 <p align="center">
   <img src="assets/gtc.jpg" alt="Gran Telescopio de Canarias (GTC)" width="100%">
 </p>
-<p align="center"><sub><i>Gran Telescopio de Canarias (GTC), La Palma. Image credit: [fill in based on the source you use]</i></sub></p>
+<p align="center"><sub><i>Gran Telescopio de Canarias (GTC), La Palma.</i></sub></p>
 
 <h1 align="center">Jorge de la Rosa</h1>
-<h3 align="center">AI/ML Engineer &amp; Researcher · LLM Agents · Applied ML for Science · Neurotechnology</h3>
+<h3 align="center">AI/ML Engineer &amp; Researcher · Applied ML for Science · Neurotechnology</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jorge-de-la-rosa-padr%C3%B3n"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>

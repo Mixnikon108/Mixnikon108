@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/gtc.jpg" alt="Gran Telescopio de Canarias (GTC)" width="50%">
+  <img src="assets/gtc.jpg" alt="Gran Telescopio de Canarias (GTC)" width="100%">
 </p>
-<p align="center"><sub><i>Gran Telescopio de Canarias (GTC), La Palma.</i></sub></p>
+<p align="center"><sub><i>Gran Telescopio de Canarias (GTC), La Palma. Image: Instituto de Astrofísica de Canarias.</i></sub></p>
 
 <h1 align="center">Jorge de la Rosa</h1>
-<h3 align="center">AI/ML Engineer &amp; Researcher · Applied ML for Science · Neurotechnology</h3>
+<h3 align="center">AI/ML Engineer &amp; Researcher · LLM Agents · Applied ML for Science · Neurotechnology</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jorge-de-la-rosa-padr%C3%B3n"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -15,19 +15,19 @@
 
 ---
 
-### 🔭 About me
-I build and ship machine-learning systems end to end, and I do research in neurotechnology. I currently work at **GRANTECAN (Gran Telescopio de Canarias / IAC)**, applying AI across observatory operations (LLM agents, forecasting, computer vision and scheduling optimization) for the 10.4 m GTC, the largest single-aperture optical telescope in the world.
+## About
+I work at the Gran Telescopio de Canarias (GRANTECAN / IAC), applying machine learning to observatory operations: LLM agents, time-series forecasting, computer vision, and observation scheduling for the 10.4-metre GTC. I also do research in neurotechnology and brain-computer interfaces.
 
-### 🧠 Focus
-- **LLM agents** and evaluation
-- **Applied ML** for scientific and control systems: forecasting, optimization, computer vision, reinforcement learning
-- **Neurotechnology and BCIs**: EEG/EMG decoding
+## Focus
+- Machine learning for scientific and control systems: forecasting, optimization, computer vision, reinforcement learning
+- LLM agents and their evaluation
+- Neural signal decoding (EEG/EMG) and brain-computer interfaces
 
-### 🏆 Highlights
+## Background
+- MSc in Neurotechnology and BSc in Data Science and Artificial Intelligence, Universidad Politécnica de Madrid
 - First-author IEEE paper: *Motor Imagery EEG Signals in Subjects with High Uncertainty using a Spectral Transformer* (ACDSA 2026)
-- MSc in Neurotechnology and BSc in Data Science &amp; AI, best academic record of the graduating class, Universidad Politécnica de Madrid
 
-### 📌 Selected projects
+## Selected projects
 | Project | What it is |
 | --- | --- |
 | [intracortical-bci-decoder](https://github.com/Mixnikon108/intracortical-bci-decoder) | Reproducing and extending the Willett et al. (2021) intracortical handwriting BCI decoder (Transformer + GPT-2 rescoring) |
@@ -36,7 +36,7 @@ I build and ship machine-learning systems end to end, and I do research in neuro
 | [Neuroprosthetics](https://github.com/Mixnikon108/Neuroprosthetics) | Real-time EEG/EMG decoding to control a robotic arm and gripper |
 | [neural-membrane-dynamics](https://github.com/Mixnikon108/neural-membrane-dynamics) | Biophysical neuron simulations of action-potential dynamics |
 
-### 🛠️ Tech
+## Tech
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch">
@@ -51,7 +51,7 @@ I build and ship machine-learning systems end to end, and I do research in neuro
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
 </p>
 
-### 📊 GitHub stats
+## GitHub stats
 <p align="center">
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=Mixnikon108&show_icons=true&hide_border=true&title_color=0A66C2&icon_color=0A66C2" alt="GitHub stats">
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mixnikon108&layout=compact&hide_border=true&title_color=0A66C2" alt="Top languages">

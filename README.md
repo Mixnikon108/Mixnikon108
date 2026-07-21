@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/gtc.jpg" alt="Gran Telescopio de Canarias (GTC)" width="100%">
+  <img src="assets/gtc.jpg" alt="Gran Telescopio de Canarias (GTC)" width="50%">
 </p>
 <p align="center"><sub><i>Gran Telescopio de Canarias (GTC), La Palma.</i></sub></p>
 

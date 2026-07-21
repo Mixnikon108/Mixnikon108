@@ -1,4 +1,9 @@
-<h1 align="center">Hi, I'm Jorge 👋</h1>
+<p align="center">
+  <img src="assets/gtc.jpg" alt="Gran Telescopio de Canarias (GTC)" width="100%">
+</p>
+<p align="center"><sub><i>Gran Telescopio de Canarias (GTC), La Palma. Image credit: [fill in based on the source you use]</i></sub></p>
+
+<h1 align="center">Jorge de la Rosa</h1>
 <h3 align="center">AI/ML Engineer &amp; Researcher · LLM Agents · Applied ML for Science · Neurotechnology</h3>
 
 <p align="center">

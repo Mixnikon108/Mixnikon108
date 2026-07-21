@@ -4,7 +4,7 @@
 <p align="center"><sub><i>Gran Telescopio de Canarias (GTC), La Palma. Image: Instituto de Astrofísica de Canarias.</i></sub></p>
 
 <h1 align="center">Jorge de la Rosa</h1>
-<h3 align="center">AI/ML Engineer &amp; Researcher · LLM Agents · Applied ML for Science · Neurotechnology</h3>
+<h3 align="center">AI/ML Engineer &amp; Researcher · Applied ML for Science · Neurotechnology</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jorge-de-la-rosa-padr%C3%B3n"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -16,7 +16,7 @@
 ---
 
 ## About
-I work at the Gran Telescopio de Canarias (GRANTECAN / IAC), applying machine learning to observatory operations: LLM agents, time-series forecasting, computer vision, and observation scheduling for the 10.4-metre GTC. I also do research in neurotechnology and brain-computer interfaces.
+I work at the Gran Telescopio de Canarias (GRANTECAN / IAC), applying machine learning to observatory operations: LLM agents, time-series forecasting, computer vision, and observation scheduling for the 10.4-metre GTC, the largest single-aperture optical telescope in the world. I also do research in neurotechnology and brain-computer interfaces.
 
 ## Focus
 - Machine learning for scientific and control systems: forecasting, optimization, computer vision, reinforcement learning
